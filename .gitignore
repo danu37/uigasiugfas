@@ -1,0 +1,11 @@
+# File rahasia / API Key lokal (jangan pernah di-push ke GitHub)
+config_ai.local.php
+.env
+.env.local
+
+# File PDF sertifikat hasil generate lokal
+certificates/*.pdf
+
+# File sistem OS & editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" fill="none">
+  <defs>
+    <linearGradient id="cloudBack" x1="160" y1="90" x2="540" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BBEF8"/>
+      <stop offset="55%" stop-color="#7EA6F0"/>
+      <stop offset="100%" stop-color="#C8DCFD"/>
+    </linearGradient>
+    <linearGradient id="cloudMid" x1="220" y1="120" x2="520" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6A95E8"/>
+      <stop offset="100%" stop-color="#A8C5FA"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="340" y1="365" x2="340" y2="455" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE8FD" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="boardFill" x1="210" y1="155" x2="515" y2="355" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAFCFF"/>
+      <stop offset="100%" stop-color="#EAF2FE"/>
+    </linearGradient>
+    <linearGradient id="coinSide" x1="95" y1="20" x2="155" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4B74CB"/>
+      <stop offset="100%" stop-color="#7EA4F0"/>
+    </linearGradient>
+    <linearGradient id="jacketLeft" x1="190" y1="245" x2="245" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6992E6"/>
+      <stop offset="100%" stop-color="#4873CB"/>
+    </linearGradient>
+    <linearGradient id="shirtRight" x1="510" y1="245" x2="565" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#85ACF4"/>
+      <stop offset="100%" stop-color="#5B86DF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floating 3D Pie Coin (Top-Left, matching reference) -->
+  <g transform="translate(110, 38) rotate(-28)">
+    <ellipse cx="38" cy="36" rx="36" ry="24" fill="url(#coinSide)"/>
+    <ellipse cx="42" cy="30" rx="36" ry="24" fill="#DCE9FE" stroke="#6E96E8" stroke-width="1.5"/>
+    <path d="M42 30 L42 6 A36 24 0 0 1 75 22 Z" fill="#527CD2"/>
+    <path d="M42 30 L75 22 A36 24 0 0 1 56 52 Z" fill="#92B5F6"/>
+    <ellipse cx="36" cy="72" rx="22" ry="6" fill="#DCE8FC" opacity="0.55"/>
+  </g>
+
+  <!-- Floating Blue Sphere (Top-Right) -->
+  <circle cx="508" cy="108" r="10.5" fill="#6F98EA"/>
+  <circle cx="505" cy="105" r="3.5" fill="#B6CFFB" opacity="0.8"/>
+
+  <!-- Organic Textured Blue Cloud Backdrop -->
+  <path d="M168 330 C130 292, 148 212, 205 186 C228 122, 312 88, 388 118 C448 140, 476 112, 520 144 C568 178, 574 256, 545 316 C528 352, 488 364, 442 365 L195 365 C180 365, 174 345, 168 330 Z" fill="url(#cloudBack)" opacity="0.72"/>
+  <path d="M198 350 C176 305, 198 228, 248 205 C275 152, 355 135, 412 162 C466 188, 522 175, 542 225 C558 265, 544 330, 512 360 Z" fill="url(#cloudMid)" opacity="0.52"/>
+
+  <!-- Decorative Botanical Leaves Behind Board -->
+  <path d="M188 316 C146 286, 134 244, 145 224 C164 232, 190 264, 202 305 Z" fill="#89AFF2" opacity="0.78"/>
+  <path d="M178 340 C132 325, 115 292, 122 276 C144 278, 174 302, 190 332 Z" fill="#ABC7FA" opacity="0.85"/>
+  <path d="M278 164 C274 122, 294 102, 309 104 C324 108, 336 135, 332 164 Z" fill="#6B96EA" opacity="0.72"/>
+  <path d="M538 336 C572 302, 594 264, 588 242 C568 248, 544 282, 526 322 Z" fill="#84ABF1" opacity="0.8"/>
+
+  <!-- Perspective Floor Glow & Baseline -->
+  <polygon points="105,366 575,366 635,442 45,442" fill="url(#floorGrad)"/>
+  <line x1="128" y1="366" x2="564" y2="366" stroke="#4F74B8" stroke-width="1.4" opacity="0.65"/>
+
+  <!-- Main Analytics Dashboard Screen -->
+  <g>
+    <!-- Outer Screen Frame -->
+    <rect x="232" y="154" width="286" height="196" rx="11" fill="url(#boardFill)" stroke="#1A4B8C" stroke-width="2.2"/>
+    <!-- Left Sidebar Strip inside Dashboard -->
+    <path d="M243 155 H264 V349 H243 A10 10 0 0 1 233 339 V165 A10 10 0 0 1 243 155 Z" fill="#6D94E2"/>
+    <circle cx="248.5" cy="176" r="6" fill="#D9E7FD"/>
+    <circle cx="248.5" cy="198" r="6" fill="#BDD4FB"/>
+    <circle cx="248.5" cy="220" r="6" fill="#BDD4FB"/>
+    <circle cx="248.5" cy="242" r="6" fill="#BDD4FB"/>
+    <circle cx="248.5" cy="264" r="6" fill="#BDD4FB"/>
+    <circle cx="248.5" cy="330" r="6" fill="#D9E7FD"/>
+
+    <!-- Top Left Header Bars -->
+    <rect x="284" y="175" width="52" height="6" rx="3" fill="#8AAEEB"/>
+    <rect x="284" y="187" width="76" height="6" rx="3" fill="#B5CEFA"/>
+    <rect x="284" y="199" width="64" height="5" rx="2.5" fill="#D2E2FC"/>
+
+    <!-- Three Square Stat Badges -->
+    <rect x="284" y="218" width="10" height="10" rx="2.5" fill="#6B94E6"/>
+    <rect x="300" y="218" width="10" height="10" rx="2.5" fill="#94B5F4"/>
+    <rect x="316" y="218" width="10" height="10" rx="2.5" fill="#BED5FB"/>
+
+    <!-- Horizontal Progress Bars -->
+    <rect x="284" y="241" width="76" height="11" rx="3" fill="#DAE7FD"/>
+    <rect x="284" y="241" width="44" height="11" rx="3" fill="#7CA2EC"/>
+
+    <rect x="284" y="260" width="76" height="11" rx="3" fill="#DAE7FD"/>
+    <rect x="284" y="260" width="56" height="11" rx="3" fill="#5D87DF"/>
+
+    <rect x="284" y="279" width="76" height="11" rx="3" fill="#DAE7FD"/>
+    <rect x="284" y="279" width="24" height="11" rx="3" fill="#2A61C4"/>
+
+    <!-- Central Pie Chart -->
+    <circle cx="414" cy="234" r="40" fill="#8FB2F3"/>
+    <path d="M414 234 L414 194 A40 40 0 0 0 380 255 Z" fill="#ABC7FA"/>
+    <path d="M414 234 L454 234 A40 40 0 0 1 414 274 Z" fill="#5F89E1"/>
+    <!-- Popped-out Slice -->
+    <path d="M419 229 L419 189 A40 40 0 0 1 453 208 Z" fill="#4672CE"/>
+
+    <!-- Right Legend Rows -->
+    <rect x="470" y="196" width="9" height="8" rx="2" fill="#6D95E6"/>
+    <rect x="483" y="198" width="20" height="4" rx="2" fill="#B7CFFA"/>
+    <rect x="470" y="210" width="9" height="8" rx="2" fill="#8FB2F3"/>
+    <rect x="483" y="212" width="20" height="4" rx="2" fill="#B7CFFA"/>
+    <rect x="470" y="224" width="9" height="8" rx="2" fill="#527CD3"/>
+    <rect x="483" y="226" width="20" height="4" rx="2" fill="#B7CFFA"/>
+
+    <!-- Bottom 3 Summary Cards -->
+    <rect x="280" y="309" width="224" height="28" rx="6" fill="#DCE9FD" opacity="0.7"/>
+    <circle cx="296" cy="323" r="7" fill="#8EB1F2"/>
+    <rect x="308" y="318" width="36" height="4" rx="2" fill="#7F9FD9"/>
+    <rect x="308" y="325" width="26" height="3.5" rx="1.75" fill="#A7C2F3"/>
+
+    <circle cx="372" cy="323" r="7" fill="#8EB1F2"/>
+    <rect x="384" y="318" width="36" height="4" rx="2" fill="#7F9FD9"/>
+    <rect x="384" y="325" width="26" height="3.5" rx="1.75" fill="#A7C2F3"/>
+
+    <circle cx="448" cy="323" r="7" fill="#8EB1F2"/>
+    <rect x="460" y="318" width="34" height="4" rx="2" fill="#7F9FD9"/>
+    <rect x="460" y="325" width="24" height="3.5" rx="1.75" fill="#A7C2F3"/>
+  </g>
+
+  <!-- Left Character (Presenter holding Mini Bar-Chart Card) -->
+  <g>
+    <!-- Feet / Shoes -->
+    <path d="M198 386 L186 393 C183 394, 184 397, 188 397 L205 397 L205 386 Z" fill="#18325B"/>
+    <path d="M235 385 L251 391 C254 392, 254 396, 249 396 L231 396 L231 385 Z" fill="#18325B"/>
+    <!-- Legs / Wide Trousers -->
+    <polygon points="201,310 218,310 208,387 193,387" fill="#3B66C0"/>
+    <polygon points="218,310 236,310 245,386 227,386" fill="#2E57B0"/>
+    <!-- Torso / Jacket -->
+    <path d="M198 242 C202 236, 230 236, 234 242 L243 312 L190 312 Z" fill="url(#jacketLeft)"/>
+    <!-- Neck & Head -->
+    <rect x="212" y="226" width="9" height="12" rx="4" fill="#FAD8C7"/>
+    <!-- Hair Back -->
+    <path d="M202 212 C202 197, 231 197, 231 212 L233 230 L200 230 Z" fill="#13294B"/>
+    <!-- Face -->
+    <circle cx="216.5" cy="215" r="11" fill="#FCE0D2"/>
+    <!-- Bob Bangs -->
+    <path d="M204 212 C205 201, 228 201, 229 213 C223 209, 211 209, 204 212 Z" fill="#13294B"/>
+    <!-- Held Analytics Mini Board -->
+    <rect x="160" y="294" width="64" height="48" rx="4" fill="#FFFFFF" stroke="#1E4B8A" stroke-width="1.8"/>
+    <circle cx="168" cy="322" r="1.8" fill="#3B66C0"/>
+    <circle cx="168" cy="328" r="1.8" fill="#7CA2EC"/>
+    <circle cx="168" cy="334" r="1.8" fill="#AFC9FA"/>
+    <rect x="176" y="314" width="6" height="22" rx="1.5" fill="#89AEF2"/>
+    <rect x="186" y="305" width="6" height="31" rx="1.5" fill="#4D78D3"/>
+    <rect x="196" y="310" width="6" height="26" rx="1.5" fill="#9BBBF6"/>
+    <rect x="206" y="302" width="6" height="34" rx="1.5" fill="#5D87DF"/>
+    <!-- Hands holding board -->
+    <circle cx="192" cy="294" r="4" fill="#FAD8C7"/>
+    <circle cx="223" cy="296" r="4" fill="#FAD8C7"/>
+  </g>
+
+  <!-- Foreground 3D Isometric Bar Chart Rising from Portal Hole -->
+  <g transform="translate(396, 336)">
+    <ellipse cx="42" cy="56" rx="34" ry="8" fill="#1C4684"/>
+    <!-- Bar 1 (Tallest Left) -->
+    <polygon points="18,10 30,4 30,57 18,57" fill="#4B76D1"/>
+    <polygon points="30,4 40,10 40,57 30,57" fill="#85AAF2"/>
+    <polygon points="18,10 30,4 40,10 28,16" fill="#BFD5FC"/>
+    <!-- Bar 2 (Middle) -->
+    <polygon points="36,22 48,16 48,58 36,58" fill="#3E68C2"/>
+    <polygon points="48,16 58,22 58,58 48,58" fill="#759DEC"/>
+    <polygon points="36,22 48,16 58,22 46,28" fill="#B5CEFB"/>
+    <!-- Bar 3 (Short Right) -->
+    <polygon points="52,35 62,30 62,56 52,56" fill="#537ED7"/>
+    <polygon points="62,30 70,35 70,56 62,56" fill="#98B8F6"/>
+    <polygon points="52,35 62,30 70,35 60,40" fill="#D2E2FD"/>
+    <!-- Small side dot -->
+    <ellipse cx="86" cy="56" rx="6" ry="2" fill="#2A5699"/>
+  </g>
+
+  <!-- Right Character (Analyst placing Widget Card) -->
+  <g>
+    <!-- Shoes -->
+    <path d="M530 388 L516 394 C513 395, 514 398, 519 398 L538 398 L538 388 Z" fill="#18325B"/>
+    <path d="M554 378 L567 389 C569 392, 566 395, 562 393 L547 384 Z" fill="#18325B"/>
+    <!-- Trousers -->
+    <path d="M526 306 L544 306 L539 389 L524 389 Z" fill="#3B66C0"/>
+    <path d="M540 306 L556 306 L561 381 L545 384 Z" fill="#2C54AC"/>
+    <!-- Shirt -->
+    <path d="M524 242 C529 235, 553 235, 558 243 L560 308 L522 308 Z" fill="url(#shirtRight)"/>
+    <!-- Floating UI Card held in hand -->
+    <rect x="466" y="260" width="60" height="28" rx="4" fill="#DCE9FE" stroke="#8EB1F2" stroke-width="1.2"/>
+    <rect x="474" y="268" width="38" height="4" rx="2" fill="#7EA4EE"/>
+    <rect x="474" y="276" width="28" height="4" rx="2" fill="#9FBDF7"/>
+    <!-- Arm reaching to card -->
+    <path d="M535 254 L518 274 L524 281 L546 265 Z" fill="#6790E5"/>
+    <circle cx="516" cy="276" r="4.2" fill="#FAD8C7"/>
+    <!-- Head & Hair -->
+    <rect x="536" y="226" width="9" height="12" rx="4" fill="#FAD8C7"/>
+    <circle cx="539" cy="215" r="11" fill="#FCE0D2"/>
+    <path d="M528 212 C527 199, 551 197, 552 211 C553 217, 549 222, 545 221 C544 214, 535 211, 528 212 Z" fill="#13294B"/>
+  </g>
+</svg>
